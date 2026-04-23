@@ -1,16 +1,61 @@
-## Hi there 👋
+# 👋 Olá, eu sou Esteliano Tavares
 
-<!--
-**Esteliano-JR/Esteliano-JR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
+🚀 Focado em me tornar um Desenvolvedor Full Stack
+🌱 Atualmente aprendendo: Flutter, Firebase e APIs
+📍 Brasil
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Sou apaixonado por tecnologia e estou em constante evolução na área de desenvolvimento.
+Gosto de transformar ideias em soluções reais, principalmente criando aplicações que resolvem problemas do dia a dia.
+
+Atualmente estou desenvolvendo projetos com foco em:
+- 📱 Aplicativos com Flutter
+- 🔥 Integração com Firebase
+- 🌐 Desenvolvimento Web
+- ♻️ Soluções sustentáveis
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+💡 Linguagens:
+- Dart
+- JavaScript
+- Python
+
+⚙️ Tecnologias:
+- Flutter
+- PostgreSQL
+- Git & GitHub
+- Node.js
+- MySQL
+
+---
+
+## 📌 Projetos em Destaque
+
+🔹 Banco Digital (Flutter)
+🔹 Sistema de Registro de Resíduos
+
+---
+
+## 📊 Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Esteliano-JR&show_icons=true&theme=tokyonight)
+
+![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=Esteliano-JR&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Contato
+
+📧 Email: estelianodev@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/esteliano-tavares-76836227b
+
+---
+
+✨ Em constante evolução...
