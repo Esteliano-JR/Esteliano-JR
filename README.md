@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=30&center=true&vCenter=true&width=1000&lines=Olá,+eu+sou+Esteliano+Tavares;Desenvolvedor+Full+Stack;Flutter+|+Firebase+|+API;Sempre+evoluindo+🚀" />
+</p>
 # 👋 Olá, eu sou Esteliano Tavares
 
 💻 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
